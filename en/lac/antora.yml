@@ -1,0 +1,5 @@
+name: lac
+title: Latin America and the Caribbean
+version: ~
+nav:
+- modules/ROOT/nav.adoc

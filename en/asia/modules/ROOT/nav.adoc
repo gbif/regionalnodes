@@ -5,3 +5,5 @@
 * xref:meeting-resources.adoc[Meeting resources]
 * xref:photo-album.adoc[Photo album]
 * xref:meeting-evaluation.adoc[Meeting evaluation]
+* Archived meetings
+** xref:asia-2026.adoc[2026 - Korea]

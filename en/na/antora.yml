@@ -1,5 +1,5 @@
-name: 2026na
-title: 2026 North America
+name: na
+title: North America
 version: ~
 nav:
 - modules/ROOT/nav.adoc
